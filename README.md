@@ -1,11 +1,11 @@
-# 🎓 Student Record Management System (Python)
+Student Record Management System (Python)
 
 A console-based Python application to manage student records efficiently.  
 This project allows users to add, view, search students and display class statistics using a menu-driven system.
 
 ---
 
-## 📌 Features
+ Features
 
 - Add new student records
 - View all students in formatted output
@@ -18,30 +18,28 @@ This project allows users to add, view, search students and display class statis
 - Prevent duplicate roll numbers
 - Continuous menu until exit
 
----
 
-## 🛠️ Technologies Used
+
+ Technologies Used
 
 - Python 3
 - VS Code
 - Git & GitHub
 
----
 
-## 📂 Project Structure
 
-```
+ Project Structure
+
+
 student-record-system/
 │
 ├── student_record_system.py
 ├── explanation.txt
 ├── .gitignore
 └── README.md
-```
 
----
 
-## 🚀 How To Run The Program
+ How To Run The Program
 
 1. Clone the repository:
    ```bash
@@ -58,19 +56,17 @@ student-record-system/
    python student_record_system.py
    ```
 
----
 
-## 🧠 Concepts Used
+ Concepts Used
 
-- Lists
-- Dictionaries
-- Functions
-- Loops (for & while)
-- Conditional Statements
+1. Lists
+2. Dictionaries
+3. Functions
+4. Loops (for & while)
+5. Conditional Statements
 
----
 
-## 📊 Grading Criteria
+Grading Criteria
 
 | Average Marks | Grade |
 |----------------|--------|
@@ -82,7 +78,7 @@ student-record-system/
 
 ---
 
-## 👨‍💻 Author
+ Author
 
 **Adithya**  
 Computer Science Engineering Student  
